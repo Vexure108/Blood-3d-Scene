@@ -1,0 +1,23 @@
+{
+  "name": "blood-3d-scene",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vexure108/Blood-3d-Scene.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Vexure108/Blood-3d-Scene/issues"
+  },
+  "homepage": "https://github.com/Vexure108/Blood-3d-Scene#readme",
+  "dependencies": {
+    "three": "^0.188.0"
+  }
+}
